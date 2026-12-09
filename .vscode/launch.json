@@ -3,6 +3,41 @@
     "configurations": [
         {
             "type": "java",
+            "name": "StringReverserUsingRecursive",
+            "request": "launch",
+            "mainClass": "interviewquestions2026.Strings.StringReverserUsingRecursive",
+            "projectName": "JavaBasics (2)"
+        },
+        {
+            "type": "java",
+            "name": "StrinBuilderUsingSBWithOutReverse",
+            "request": "launch",
+            "mainClass": "interviewquestions2026.Strings.StrinBuilderUsingSBWithOutReverse",
+            "projectName": "JavaBasics (2)"
+        },
+        {
+            "type": "java",
+            "name": "StringBuilderUsingSB",
+            "request": "launch",
+            "mainClass": "interviewquestions2026.Strings.StringBuilderUsingSB",
+            "projectName": "JavaBasics (2)"
+        },
+        {
+            "type": "java",
+            "name": "StringReverse",
+            "request": "launch",
+            "mainClass": "interviewquestions2026.Strings.StringReverse",
+            "projectName": "JavaBasics (2)"
+        },
+        {
+            "type": "java",
+            "name": "CountOfAlphanuemeric",
+            "request": "launch",
+            "mainClass": "interviewquestions2026.Strings.CountOfAlphanuemeric",
+            "projectName": "JavaBasics (2)"
+        },
+        {
+            "type": "java",
             "name": "ReverseOfArray",
             "request": "launch",
             "mainClass": "interviewquestions2026.Arrays.ReverseOfArray",
